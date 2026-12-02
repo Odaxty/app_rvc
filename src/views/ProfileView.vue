@@ -434,7 +434,7 @@ const handleSignOut = async () => {
                     : profile.role === 'maison_du_velo'
                       ? 'Maison du Vélo'
                       : profile.role === 'marath_yon'
-                        ? "Marath'Yion"
+                        ? "Marath'Yon"
                         : 'Autres'
               }}
             </span>

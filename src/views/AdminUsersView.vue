@@ -26,7 +26,7 @@ const { user: authUser } = useAuth()
 const roleOptions: { value: UserAccount['role']; label: string }[] = [
   { value: 'rvc', label: 'Roche Vendée Cyclisme' },
   { value: 'maison_du_velo', label: 'Maison du Vélo' },
-  { value: 'marath_yon', label: "Marath'Yion" },
+  { value: 'marath_yon', label: "Marath'Yon" },
   { value: 'autres', label: 'Autres' },
   { value: 'admin', label: 'Administrateur' },
 ]
